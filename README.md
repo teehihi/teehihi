@@ -115,6 +115,8 @@ AI-powered code impact analysis: map a change request onto the dependency graph,
 <tr>
 <td width="50%" valign="top">
 
+<img src="https://raw.githubusercontent.com/teehihi/teehihi/main/assets/scammaze-banner.webp" width="100%" alt="SCAMMAZE — first-person scam awareness game" />
+
 <img src="https://raw.githubusercontent.com/teehihi/teehihi/main/assets/title-scammaze.svg" height="24" alt="SCAMMAZE" />
 
 ![KIROWEEN 2026 — Frankenstein](https://img.shields.io/badge/KIROWEEN_2026-Frankenstein-7654D6?style=flat-square)
@@ -127,6 +129,8 @@ First-person 3D game about spotting scams: live an ordinary day in District 4, g
 
 </td>
 <td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/teehihi/teehihi/main/assets/phoenixvision-banner.webp" width="100%" alt="PhoenixVision — real-time AI fire detection" />
 
 <img src="https://raw.githubusercontent.com/teehihi/teehihi/main/assets/title-phoenixvision.svg" height="24" alt="PhoenixVision Fire Detection" />
 
